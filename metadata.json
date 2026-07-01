@@ -1,0 +1,166 @@
+{
+	"name": "Text Masking",
+	"slug": "text-masking",
+	"version": 1,
+	"description": "Headline acts as a window onto a slowly drifting photograph — large letterforms, the photograph showing through them, a clean colored hero around the cut-out.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"mask",
+		"image",
+		"typography"
+	],
+	"category": "Typography",
+	"featured": true,
+	"dateCreated": 1781222400000,
+	"poster": "/images/heroes/text-masking.png",
+	"install": {
+		"package": "@crazygl/hero-text-masking"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1200,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": true,
+		"resizeTracking": true,
+		"scrollTracking": false,
+		"supportsImages": true,
+		"supportsTransparency": true,
+		"interactive": true,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"none",
+			"pointer"
+		],
+		"interactivity": "pointer"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "heading",
+						"label": "Heading",
+						"type": "text",
+						"default": "wild"
+					},
+					{
+						"id": "subheading",
+						"label": "Subheading",
+						"type": "text",
+						"default": ""
+					},
+					{
+						"id": "image",
+						"label": "Background image",
+						"type": "media",
+						"default": "https://crazygl.com/samples/nature1.avif"
+					}
+				]
+			},
+			{
+				"label": "Drift",
+				"fields": [
+					{
+						"id": "driftSpeed",
+						"label": "Drift speed",
+						"type": "slider",
+						"default": 0.4,
+						"min": 0,
+						"max": 3,
+						"step": 0.05
+					},
+					{
+						"id": "driftAmount",
+						"label": "Drift amount (%)",
+						"type": "slider",
+						"default": 8,
+						"min": 0,
+						"max": 40,
+						"step": 1,
+						"unit": "%"
+					},
+					{
+						"id": "parallaxStrength",
+						"label": "Pointer parallax",
+						"type": "slider",
+						"default": 0.5,
+						"min": 0,
+						"max": 1,
+						"step": 0.02
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "fontSize",
+						"label": "Font size",
+						"type": "slider",
+						"default": 320,
+						"min": 80,
+						"max": 600,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "headingFontFamily",
+						"label": "Font",
+						"type": "font",
+						"default": "Inter"
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Weight",
+						"type": "slider",
+						"default": 900,
+						"min": 100,
+						"max": 900,
+						"step": 100
+					},
+					{
+						"id": "letterSpacing",
+						"label": "Letter spacing",
+						"type": "slider",
+						"default": -0.04,
+						"min": -0.1,
+						"max": 0.2,
+						"step": 0.005,
+						"unit": "em"
+					},
+					{
+						"id": "subColor",
+						"label": "Subheading colour",
+						"type": "color",
+						"default": "#9aa1ad"
+					}
+				]
+			},
+			{
+				"label": "Backdrop",
+				"fields": [
+					{
+						"id": "transparentBackground",
+						"label": "Transparent background",
+						"type": "toggle",
+						"default": false
+					},
+					{
+						"id": "bgColor",
+						"label": "Background",
+						"type": "color",
+						"default": "#0a0c14"
+					}
+				]
+			}
+		]
+	}
+}

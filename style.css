@@ -1,0 +1,4 @@
+crazygl-hero[data-crazygl="text-masking"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; gap: 14px; }
+crazygl-hero[data-crazygl="text-masking"] .crazygl-tmsk-wrap { text-align: center; }
+crazygl-hero[data-crazygl="text-masking"] .crazygl-tmsk-h { line-height: 0.95; background-size: 200% 200%; background-position: 50% 50%; background-repeat: no-repeat; -webkit-background-clip: text; background-clip: text; color: transparent; will-change: background-position; }
+crazygl-hero[data-crazygl="text-masking"] .crazygl-tmsk-sub { font-size: clamp(14px, 1.4vw, 18px); }
